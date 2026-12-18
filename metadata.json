@@ -1,0 +1,6 @@
+{
+  "name": "Santa Call",
+  "description": "A magical Bengali video call experience with Santa Claus for kids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
